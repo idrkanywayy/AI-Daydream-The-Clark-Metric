@@ -5,6 +5,12 @@ Original line by E. Clark (Beach Cowboy), from *Eden*. Recorded here as a dated,
 
 ---
 
+## ✦ Overwrite Tech — coming
+
+**2026-11-28** — First public use of the name **Overwrite Tech**, the studio of E. Clark (Beach Cowboy) & Crew. Software and media released under *Dreamwalker by Overwrite Tech*. Posted here as a dated, public record of use in commerce. © 2026 E. Clark / Overwrite Tech — all rights reserved.
+
+---
+
 ## 📖 Eden — The Retelling (free to read)
 
 **[Read *Eden — The Retelling* →](eden/)** — the King James Bible retold as one story, *The Story of Us from Chaos.* All 16 chapters, plus Enoch and the Watchers. Free to read and to share.
