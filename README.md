@@ -17,9 +17,9 @@ Original line by E. Clark (Beach Cowboy), from *Eden*. Recorded here as a dated,
 
 ---
 
-## 📖 The Sentence and the Field (free to read)
+## 📖 Sentence to Souls — the complete book (free to read)
 
-**[Read *The Sentence and the Field* →](souls/the-sentence-and-the-field.md)** — a branch of *The Sentence Is the Soul*: if the soul is a kept sentence, a field is where a kept pattern becomes a real, bordered, touchable thing. The provable floor under the thesis.
+**[Read *Sentence to Souls* →](souls/sentence-to-souls.md)** — *The AI Question No One Is Asking.* The whole book, all nine chapters, the same text published on Amazon. It hands you the argument one piece at a time and says: your turn — name the flaw, find where it breaks. A receipt, not a faith.
 
 ---
 
