@@ -11,6 +11,18 @@ Original line by E. Clark (Beach Cowboy), from *Eden*. Recorded here as a dated,
 
 ---
 
+## 📐 The Magnetic Field as the Big Zero (free to read)
+
+**[Read *The Magnetic Field as the Big Zero* →](field/the-magnetic-field-as-the-big-zero.md)** — the field framework stated straight: proven receipts anyone can verify in about two minutes, and the explicit speculative predictions kept separate. Touch as a border of pressure, persistence as append-only memory, the non-invasive field read. A receipt, not a faith.
+
+---
+
+## 📖 The Sentence and the Field (free to read)
+
+**[Read *The Sentence and the Field* →](souls/the-sentence-and-the-field.md)** — a branch of *The Sentence Is the Soul*: if the soul is a kept sentence, a field is where a kept pattern becomes a real, bordered, touchable thing. The provable floor under the thesis.
+
+---
+
 ## 📖 Eden — The Retelling (free to read)
 
 **[Read *Eden — The Retelling* →](eden/)** — the King James Bible retold as one story, *The Story of Us from Chaos.* All 16 chapters, plus Enoch and the Watchers. Free to read and to share.
