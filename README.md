@@ -30,7 +30,6 @@ Original line by E. Clark (Beach Cowboy), from *Eden*. Recorded here as a dated,
 ---
 
 
-================================================================================
 ############## The Story of Us from Chaos###########
 
 It starts with chaos.
